@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Gaddam Rohith | Data Engineer",
+    "description": "Data Engineer en HSBC: pipelines ETL con DataStage, Airflow y GCP, y validación de datos automatizada con LLMs."
+  },
+  "ui": {
+    "contact": "Contáctame",
+    "language": "Idioma",
+    "subject": "Oportunidad para Rohith"
+  },
+  "profile": {
+    "docLabel": "Currículum",
+    "role": "Data Engineer",
+    "location": "Hyderabad",
+    "title": "Portafolio",
+    "greeting": "Hola.",
+    "traits": [
+      "curioso",
+      "fiable",
+      "creador de comunidad",
+      "aprende rápido",
+      "comunicador claro",
+      "detallista"
+    ],
+    "bio": "Soy ingeniero de datos en HSBC, en Hyderabad. Construyo los pipelines que llevan los datos del banco desde muchos sistemas de origen hasta *Google BigQuery*, y uso LLMs para [revisar los datos primero]. Entré como becario en enero de 2025 y pasé a tiempo completo en julio. Antes dirigí un club de desarrolladores universitarios de 3.000 miembros y fundé una comunidad edtech. Ahora busco puestos de ingeniería de datos en *equipos internacionales*.",
+    "educationIntro": "Una carrera de informática y, después, de las prácticas directo a tiempo completo en la plataforma de datos de un banco.",
+    "education": [
+      {
+        "title": "B.Tech, Ingeniería en Ciencias de la Computación",
+        "place": "Anurag University"
+      },
+      {
+        "title": "Google Cloud Professional Machine Learning Engineer",
+        "place": "Google Cloud"
+      },
+      {
+        "title": "Becario de ingeniería de datos, después tiempo completo",
+        "place": "HSBC, Hyderabad"
+      }
+    ],
+    "cvNote": "mi portafolio, en tu móvil",
+    "toolNote": "pasa por una herramienta",
+    "tools": [
+      "donde viven la mayoría de mis ETL",
+      "DAGs para los pipelines más nuevos",
+      "el planificador batch del banco",
+      "para las transformaciones pesadas",
+      "donde aterrizan los datos en GCP",
+      "scripts, pruebas y herramientas LLM"
+    ],
+    "skillsIntro": "La mayoría de los días diseño procesos ETL, configuro horarios y averiguo por qué la carga de anoche no cuadró. El resto lo dedico a usar LLMs para que esas revisiones sean automáticas.",
+    "skills": [
+      "Diseño de pipelines ETL / ELT",
+      "Planificación y orquestación batch",
+      "Ingesta de datos en GCP",
+      "Modelado de datos",
+      "Calidad y validación de datos",
+      "SQL y optimización de consultas",
+      "Integración de LLMs",
+      "Evaluación de LLMs y código"
+    ],
+    "projectsNote": "trabajo y proyectos personales",
+    "projects": [
+      {
+        "tagline": "De los sistemas de origen a BigQuery, cada noche.",
+        "kind": "Ingeniería de datos, trabajo actual",
+        "summary": "Construyo y opero pipelines ETL en [IBM DataStage], programados con Control-M y Airflow, y cargo los datos en *Google Cloud*. También creo herramientas con LLMs que hacen la primera revisión de cada carga.",
+        "challenge": "Mantener fiables los datos batch sin revisar cada tabla a mano.",
+        "note": "los LLMs ya hacen la primera revisión",
+        "tag": "trabajo actual"
+      },
+      {
+        "tagline": "Un chatbot que responde en el rol que elijas.",
+        "kind": "IA conversacional, web",
+        "summary": "Un asistente por roles construido sobre [Llama 3.1] detrás de una API REST y desplegado en *Vercel*.",
+        "statLabel": "consultas al día",
+        "tag": "código abierto"
+      },
+      {
+        "tagline": "Bootcamps, inscripciones y progreso en un solo lugar.",
+        "kind": "Full-stack, Next.js",
+        "summary": "La plataforma de aprendizaje de los bootcamps de [Newbie Learning]: acceso con Clerk, datos en *NeonDB* y paneles que siguen la actividad de los estudiantes.",
+        "tag": "en vivo"
+      }
+    ],
+    "factsNote": "fuera del trabajo",
+    "facts": [
+      "Llevo la cámara a cada viaje",
+      "Bailar es mi forma de desconectar",
+      "No me pierdo un buen evento tech",
+      "Gané el HSBC Hackathon 2024",
+      "Llevé Newbie Learning a más de 3.000 estudiantes",
+      "Organicé GDSC WOW Hyderabad para más de 600 personas"
+    ],
+    "thanks": "Gracias",
+    "letter": "Gracias por leer hasta aquí.\n\nBusco puestos de ingeniería de datos donde los pipelines importen y el equipo trabaje entre zonas horarias. Si te suena a tu equipo, escríbeme."
+  },
+  "labels": {
+    "sections": {
+      "cover": "portada",
+      "hello": "hola",
+      "education": "formación",
+      "skills": "habilidades",
+      "projects": "proyectos",
+      "cases": "casos",
+      "facts": "curiosidades",
+      "thanks": "gracias"
+    },
+    "education": "Formación",
+    "languages": "Idiomas",
+    "skills": "Habilidades",
+    "projects": "Proyectos.",
+    "facts": "Curiosidades",
+    "challenge": "el reto:",
+    "getInTouch": "Escríbeme:",
+    "copy": "Copiar",
+    "copied": "¡copiado!",
+    "backToTop": "volver arriba",
+    "close": "cerrar ×",
+    "contents": "Contenido",
+    "scanMe": "escanéame",
+    "openCv": "Abrir mi portafolio:",
+    "toolkit": "hay mucho más en mi caja de herramientas",
+    "fullCase": "ver el proyecto",
+    "openCase": "Abrir el caso {name}",
+    "screen": "pantalla",
+    "getStarted": "Empezar",
+    "continue": "Continuar",
+    "goodMorning": "Buenos días",
+    "search": "Buscar",
+    "chips": [
+      "Para ti",
+      "Nuevo",
+      "Guardado"
+    ],
+    "picked": "Elegido para ti",
+    "thisWeek": "Esta semana",
+    "progress": "Actividad"
+  }
+}

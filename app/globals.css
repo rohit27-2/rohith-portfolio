@@ -1,0 +1,42 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: #ecebe7; color: #242426; overflow-x: hidden; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* Language switch and contact, docked bottom right on every sheet */
+.dock {
+  position: fixed; z-index: 80;
+  right: max(16px, env(safe-area-inset-right, 0px));
+  bottom: max(16px, env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 6px; padding: 6px;
+  background: #242426; color: #ecebe7; border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .22);
+  font: 500 14px/1 Poppins, ui-sans-serif, system-ui, sans-serif;
+}
+.lang { display: flex; gap: 2px; }
+.lang-btn {
+  min-width: 40px; min-height: 40px; padding: 0 10px; border: 0; border-radius: 999px;
+  background: transparent; color: #b9b8b3; font: inherit; letter-spacing: .04em; cursor: pointer;
+}
+.lang-btn:hover { color: #ecebe7; }
+.lang-btn[aria-pressed="true"] { background: #ecebe7; color: #242426; }
+.dock-contact {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px;
+  border-radius: 999px; background: #7d84ef; color: #fff; text-decoration: none; font-weight: 600; white-space: nowrap;
+}
+.dock-contact:hover { background: #6b72e6; }
+.dock :focus-visible { outline: 2px solid #7d84ef; outline-offset: 2px; }
+
+@media (max-width: 480px) {
+  .dock { left: 50%; right: auto; transform: translateX(-50%); }
+}
+
+/* Long project names wrap under their phone instead of running into the next one */
+.mgn-root .mgn-card-label { white-space: normal; text-align: center; line-height: 1.05; max-width: 100%; }
+
+/* Keep the last lines of the page clear of the dock */
+.mgn-root { padding-bottom: 76px; }

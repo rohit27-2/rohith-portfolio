@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "title": "Gaddam Rohith | Data Engineer",
+    "description": "Data Engineer at HSBC building ETL pipelines with DataStage, Airflow and GCP, and using LLMs to automate data validation."
+  },
+  "ui": {
+    "contact": "Contact me",
+    "language": "Language",
+    "subject": "Opportunity for Rohith"
+  },
+  "profile": {
+    "docLabel": "Curriculum Vitae",
+    "role": "Data Engineer",
+    "location": "Hyderabad",
+    "title": "Portfolio",
+    "greeting": "Hello.",
+    "traits": [
+      "curious",
+      "reliable",
+      "community builder",
+      "fast learner",
+      "clear communicator",
+      "detail-oriented"
+    ],
+    "bio": "I'm a data engineer at HSBC in Hyderabad. I build the pipelines that carry bank data from many source systems into *Google BigQuery*, and I use LLMs to [check the data first]. I joined as an intern in January 2025 and went full-time that July. Before that I led a 3,000-member student developer club and founded an edtech community. Now I'm looking for data engineering roles with *international teams*.",
+    "educationIntro": "A computer science degree, then straight from internship to full-time on a bank's data platform.",
+    "education": [
+      {
+        "title": "B.Tech, Computer Science and Engineering",
+        "place": "Anurag University"
+      },
+      {
+        "title": "Google Cloud Professional Machine Learning Engineer",
+        "place": "Google Cloud"
+      },
+      {
+        "title": "Data Engineering Intern, then full-time",
+        "place": "HSBC, Hyderabad"
+      }
+    ],
+    "cvNote": "my portfolio, on your phone",
+    "toolNote": "hover a tool",
+    "tools": [
+      "where most of my ETL jobs live",
+      "DAGs for the newer pipelines",
+      "the bank's batch scheduler",
+      "for the heavy transforms",
+      "where the data lands on GCP",
+      "glue, tests and LLM scripts"
+    ],
+    "skillsIntro": "Most days I'm designing ETL jobs, wiring up schedules and chasing down why last night's load didn't match. The rest goes into using LLMs to make that checking automatic.",
+    "skills": [
+      "ETL / ELT pipeline design",
+      "Batch scheduling and orchestration",
+      "Data ingestion on GCP",
+      "Data modeling",
+      "Data quality and validation",
+      "SQL and query tuning",
+      "LLM integration",
+      "LLM and code evaluation"
+    ],
+    "projectsNote": "work and side projects",
+    "projects": [
+      {
+        "tagline": "Source systems to BigQuery, every night.",
+        "kind": "Data engineering, day job",
+        "summary": "I build and run ETL pipelines in [IBM DataStage], scheduled with Control-M and Airflow, and land the data on *Google Cloud*. I also build LLM tools that take the first pass at validating each load.",
+        "challenge": "Keep batch data trustworthy without checking every table by hand.",
+        "note": "LLMs now do the first round of checks",
+        "tag": "day job"
+      },
+      {
+        "tagline": "A chatbot that answers in the role you pick.",
+        "kind": "Conversational AI, web",
+        "summary": "A role-based assistant built on [Llama 3.1] behind a REST API and deployed on *Vercel*.",
+        "statLabel": "queries a day",
+        "tag": "open source"
+      },
+      {
+        "tagline": "Bootcamps, sign-ups and progress in one place.",
+        "kind": "Full-stack, Next.js",
+        "summary": "The learning platform behind [Newbie Learning] bootcamps: Clerk sign-in, data in *NeonDB*, and dashboards that track learner activity.",
+        "tag": "live"
+      }
+    ],
+    "factsNote": "off the clock",
+    "facts": [
+      "I take my camera everywhere I travel",
+      "Dancing is how I switch off",
+      "I never skip a good tech event",
+      "Won the HSBC Hackathon 2024",
+      "Grew Newbie Learning to 3,000+ learners",
+      "Ran GDSC WOW Hyderabad for 600+ people"
+    ],
+    "thanks": "Thank you",
+    "letter": "Thanks for reading this far.\n\nI'm looking for data engineering roles where pipelines matter and the team spans time zones. If that sounds like yours, write to me."
+  },
+  "labels": {
+    "sections": {
+      "cover": "cover",
+      "hello": "hello",
+      "education": "education",
+      "skills": "skills",
+      "projects": "projects",
+      "cases": "case studies",
+      "facts": "fun facts",
+      "thanks": "thank you"
+    },
+    "education": "Education",
+    "languages": "Languages",
+    "skills": "Skills",
+    "projects": "Projects.",
+    "facts": "Fun Facts",
+    "challenge": "my challenge:",
+    "getInTouch": "Get in touch:",
+    "copy": "Copy",
+    "copied": "copied!",
+    "backToTop": "back to top",
+    "close": "close ×",
+    "contents": "Contents",
+    "scanMe": "scan me",
+    "openCv": "Open my portfolio:",
+    "toolkit": "there's plenty more in my toolkit",
+    "fullCase": "see the project",
+    "openCase": "Open the {name} case study",
+    "screen": "screen",
+    "getStarted": "Get started",
+    "continue": "Continue",
+    "goodMorning": "Good morning",
+    "search": "Search",
+    "chips": [
+      "For you",
+      "New",
+      "Saved"
+    ],
+    "picked": "Picked for you",
+    "thisWeek": "This week",
+    "progress": "Activity"
+  }
+}
